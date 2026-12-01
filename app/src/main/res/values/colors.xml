@@ -1,0 +1,28 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- Warna Utama Brand SakuHarian -->
+    <color name="primary">#1E88E5</color>
+    <color name="primary_dark">#1565C0</color>
+    <color name="primary_light">#BBDEFB</color>
+    <color name="accent">#00C853</color>
+
+    <!-- Warna Transaksi -->
+    <color name="color_income">#2E7D32</color>
+    <color name="color_income_light">#E8F5E9</color>
+    <color name="color_expense">#C62828</color>
+    <color name="color_expense_light">#FFEBEE</color>
+    <color name="color_balance">#1565C0</color>
+
+    <!-- Warna Netral, Teks, dan Latar Belakang (Diubah agar teks sekunder lebih gelap/jelas terbaca) -->
+    <color name="white">#FFFFFFFF</color>
+    <color name="black">#FF000000</color>
+    <color name="background_light">#F5F7FA</color>
+    <color name="card_background">#FFFFFFFF</color>
+    <color name="color_text_primary">#121212</color>
+    <color name="color_text_secondary">#424242</color>
+    <color name="color_divider">#E0E0E0</color>
+    <color name="color_chip_settled">#E8F5E9</color>
+    <color name="color_chip_unsettled">#FFF3E0</color>
+    <color name="color_text_settled">#2E7D32</color>
+    <color name="color_text_unsettled">#E65100</color>
+</resources>

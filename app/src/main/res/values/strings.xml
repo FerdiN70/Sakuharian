@@ -1,0 +1,87 @@
+<resources>
+    <!-- Nama Aplikasi dan Judul Activity -->
+    <string name="app_name">SakuHarian</string>
+    <string name="title_activity_add_transaction">Tambah Transaksi</string>
+    <string name="title_activity_detail_transaction">Detail Transaksi</string>
+
+    <!-- Ringkasan Keuangan (MainActivity) -->
+    <string name="label_balance_card_title">Ringkasan Keuangan</string>
+    <string name="label_balance">Sisa Saldo</string>
+    <string name="label_total_income">Total Pemasukan</string>
+    <string name="label_total_expense">Total Pengeluaran</string>
+    <string name="label_history_title">Riwayat Transaksi</string>
+    <string name="label_empty_state">Belum ada transaksi.\nTekan tombol + untuk menambahkan transaksi baru.</string>
+
+    <!-- Form Input (AddTransactionActivity) -->
+    <string name="label_transaction_title">Judul Transaksi</string>
+    <string name="hint_transaction_title">Contoh: Makan Siang, Gaji Bulanan</string>
+    <string name="label_transaction_amount">Nominal (Rp)</string>
+    <string name="hint_transaction_amount">0</string>
+    <string name="label_transaction_type">Jenis Transaksi</string>
+    <string name="radio_income">Pemasukan</string>
+    <string name="radio_expense">Pengeluaran</string>
+    <string name="label_category">Kategori Transaksi</string>
+    <string name="checkbox_settled">Sudah Lunas / Terverifikasi</string>
+    <string name="switch_routine">Transaksi Rutin Bulanan</string>
+    <string name="label_date">Tanggal Transaksi</string>
+    <string name="button_select_date">Pilih Tanggal</string>
+    <string name="button_save">Simpan Transaksi</string>
+
+    <!-- Kategori Spinner Array -->
+    <string-array name="category_array">
+        <item>Makan &amp; Minum</item>
+        <item>Transportasi</item>
+        <item>Tagihan</item>
+        <item>Gaji</item>
+        <item>Lainnya</item>
+    </string-array>
+
+    <!-- Detail Activity (DetailTransactionActivity) -->
+    <string name="label_detail_info">Rincian Transaksi</string>
+    <string name="label_detail_title">Nama Transaksi</string>
+    <string name="label_detail_amount">Nominal</string>
+    <string name="label_detail_type">Jenis</string>
+    <string name="label_detail_category">Kategori</string>
+    <string name="label_detail_date">Tanggal</string>
+    <string name="label_detail_settled">Status Verifikasi</string>
+    <string name="label_detail_routine">Transaksi Rutin</string>
+    <string name="status_settled_true">Lunas / Terverifikasi</string>
+    <string name="status_settled_false">Belum Lunas / Tertunda</string>
+    <string name="status_routine_true">Ya, Rutin</string>
+    <string name="status_routine_false">Tidak (Sekali)</string>
+    <string name="button_share_receipt">Bagikan Struk</string>
+    <string name="button_financial_education">Buka Edukasi Keuangan</string>
+    <string name="share_chooser_title">Bagikan Struk Transaksi Melalui</string>
+    <string name="financial_source_info">Edukasi Keuangan Resmi OJK: https://sikapiuangmu.ojk.go.id</string>
+    <string name="no_browser_found">Tidak ditemukan aplikasi peramban (browser) di perangkat.</string>
+
+    <!-- Menu & PopupMenu -->
+    <string name="menu_action_reset">Reset Semua Data</string>
+    <string name="menu_action_about">Tentang Aplikasi</string>
+    <string name="menu_item_detail">Lihat Detail</string>
+    <string name="menu_item_delete">Hapus</string>
+
+    <!-- Dialogs -->
+    <string name="dialog_delete_title">Hapus Transaksi</string>
+    <string name="dialog_delete_message">Apakah Anda yakin ingin menghapus transaksi ini?</string>
+    <string name="dialog_reset_title">Reset Semua Data</string>
+    <string name="dialog_reset_message">Semua catatan transaksi akan dihapus. Lanjutkan?</string>
+    <string name="dialog_about_title">Tentang SakuHarian</string>
+    <string name="dialog_about_message">SakuHarian v1.0\nAplikasi Pencatat Pemasukan &amp; Pengeluaran Harian.\n\nDibuat untuk memenuhi tugas praktikum pemrograman mobile Android dengan Java &amp; XML.</string>
+    <string name="dialog_button_yes">Ya</string>
+    <string name="dialog_button_cancel">Batal</string>
+    <string name="dialog_button_close">Tutup</string>
+
+    <!-- Validasi & Toast -->
+    <string name="error_empty_title">Judul transaksi tidak boleh kosong!</string>
+    <string name="error_invalid_amount">Nominal harus lebih dari 0!</string>
+    <string name="toast_transaction_saved">Transaksi berhasil disimpan!</string>
+    <string name="toast_transaction_deleted">Transaksi berhasil dihapus!</string>
+    <string name="toast_all_data_reset">Semua data transaksi telah direset!</string>
+
+    <!-- Format Default Nilai -->
+    <string name="format_currency_zero">Rp 0</string>
+    <string name="content_desc_transaction_icon">Ikon Transaksi</string>
+    <string name="content_desc_more_menu">Menu Opsi Transaksi</string>
+    <string name="content_desc_add_fab">Tambah Transaksi Baru</string>
+</resources>

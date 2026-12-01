@@ -1,0 +1,95 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.cardview.widget.CardView xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content"
+    android:layout_marginStart="@dimen/spacing_standard"
+    android:layout_marginEnd="@dimen/spacing_standard"
+    android:layout_marginTop="@dimen/spacing_small"
+    android:layout_marginBottom="@dimen/spacing_small"
+    app:cardCornerRadius="@dimen/card_corner_radius"
+    app:cardElevation="@dimen/card_elevation"
+    app:cardUseCompatPadding="true">
+
+    <androidx.constraintlayout.widget.ConstraintLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:padding="@dimen/spacing_medium">
+
+        <!-- ImageView Ikon Jenis Transaksi (Pemasukan/Pengeluaran) -->
+        <ImageView
+            android:id="@+id/ivTransactionIcon"
+            android:layout_width="@dimen/icon_size_large"
+            android:layout_height="@dimen/icon_size_large"
+            android:contentDescription="@string/content_desc_transaction_icon"
+            android:scaleType="centerInside"
+            app:layout_constraintBottom_toBottomOf="parent"
+            app:layout_constraintStart_toStartOf="parent"
+            app:layout_constraintTop_toTopOf="parent"
+            tools:src="@drawable/ic_income" />
+
+        <!-- TextView Judul Transaksi -->
+        <TextView
+            android:id="@+id/tvTransactionTitle"
+            android:layout_width="0dp"
+            android:layout_height="wrap_content"
+            android:layout_marginStart="@dimen/spacing_medium"
+            android:layout_marginEnd="@dimen/spacing_small"
+            android:ellipsize="end"
+            android:maxLines="1"
+            android:textColor="@color/color_text_primary"
+            android:textSize="@dimen/text_size_subhead"
+            android:textStyle="bold"
+            app:layout_constraintEnd_toStartOf="@+id/tvTransactionAmount"
+            app:layout_constraintStart_toEndOf="@+id/ivTransactionIcon"
+            app:layout_constraintTop_toTopOf="parent"
+            tools:text="Gaji Bulanan" />
+
+        <!-- TextView Kategori dan Tanggal -->
+        <TextView
+            android:id="@+id/tvTransactionCategoryAndDate"
+            android:layout_width="0dp"
+            android:layout_height="wrap_content"
+            android:layout_marginStart="@dimen/spacing_medium"
+            android:layout_marginTop="@dimen/spacing_micro"
+            android:layout_marginEnd="@dimen/spacing_small"
+            android:textColor="@color/color_text_secondary"
+            android:textSize="@dimen/text_size_caption"
+            app:layout_constraintEnd_toStartOf="@+id/tvTransactionAmount"
+            app:layout_constraintStart_toEndOf="@+id/ivTransactionIcon"
+            app:layout_constraintTop_toBottomOf="@+id/tvTransactionTitle"
+            tools:text="Gaji • 15 Okt 2023" />
+
+        <!-- TextView Nominal Transaksi -->
+        <TextView
+            android:id="@+id/tvTransactionAmount"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_marginEnd="@dimen/spacing_small"
+            android:textColor="@color/color_income"
+            android:textSize="@dimen/text_size_subhead"
+            android:textStyle="bold"
+            app:layout_constraintBottom_toBottomOf="@+id/tvTransactionTitle"
+            app:layout_constraintEnd_toStartOf="@+id/ivMoreOptions"
+            app:layout_constraintTop_toTopOf="@+id/tvTransactionTitle"
+            tools:text="+ Rp 5.000.000" />
+
+        <!-- ImageView Titik Tiga untuk PopupMenu -->
+        <ImageView
+            android:id="@+id/ivMoreOptions"
+            android:layout_width="@dimen/icon_size_medium"
+            android:layout_height="@dimen/icon_size_medium"
+            android:background="?attr/selectableItemBackgroundBorderless"
+            android:clickable="true"
+            android:focusable="true"
+            android:contentDescription="@string/content_desc_more_menu"
+            android:scaleType="centerInside"
+            android:src="@drawable/ic_more_vert"
+            app:layout_constraintBottom_toBottomOf="parent"
+            app:layout_constraintEnd_toEndOf="parent"
+            app:layout_constraintTop_toTopOf="parent" />
+
+    </androidx.constraintlayout.widget.ConstraintLayout>
+
+</androidx.cardview.widget.CardView>

@@ -1,0 +1,200 @@
+<?xml version="1.0" encoding="utf-8"?>
+<ScrollView xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="@color/background_light"
+    android:fillViewport="true"
+    tools:context=".DetailTransactionActivity">
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="vertical"
+        android:padding="@dimen/spacing_standard">
+
+        <androidx.cardview.widget.CardView
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginBottom="@dimen/spacing_large"
+            app:cardCornerRadius="@dimen/card_corner_radius"
+            app:cardElevation="@dimen/card_elevation">
+
+            <LinearLayout
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:orientation="vertical"
+                android:padding="@dimen/spacing_standard">
+
+                <TextView
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:text="@string/label_detail_info"
+                    android:textColor="@color/primary"
+                    android:textSize="@dimen/text_size_title"
+                    android:textStyle="bold"
+                    android:layout_marginBottom="@dimen/spacing_medium" />
+
+                <!-- Nama / Judul -->
+                <TextView
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:text="@string/label_detail_title"
+                    android:textColor="@color/color_text_secondary"
+                    android:textSize="@dimen/text_size_caption" />
+
+                <TextView
+                    android:id="@+id/tvDetailTitle"
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:layout_marginBottom="@dimen/spacing_medium"
+                    android:textColor="@color/color_text_primary"
+                    android:textSize="@dimen/text_size_subhead"
+                    android:textStyle="bold"
+                    tools:text="Belanja Bulanan" />
+
+                <!-- Nominal -->
+                <TextView
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:text="@string/label_detail_amount"
+                    android:textColor="@color/color_text_secondary"
+                    android:textSize="@dimen/text_size_caption" />
+
+                <TextView
+                    android:id="@+id/tvDetailAmount"
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:layout_marginBottom="@dimen/spacing_medium"
+                    android:textColor="@color/color_expense"
+                    android:textSize="@dimen/text_size_headline"
+                    android:textStyle="bold"
+                    tools:text="Rp 450.000" />
+
+                <!-- Jenis -->
+                <TextView
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:text="@string/label_detail_type"
+                    android:textColor="@color/color_text_secondary"
+                    android:textSize="@dimen/text_size_caption" />
+
+                <TextView
+                    android:id="@+id/tvDetailType"
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:layout_marginBottom="@dimen/spacing_medium"
+                    android:textColor="@color/color_text_primary"
+                    android:textSize="@dimen/text_size_body"
+                    tools:text="Pengeluaran" />
+
+                <!-- Kategori -->
+                <TextView
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:text="@string/label_detail_category"
+                    android:textColor="@color/color_text_secondary"
+                    android:textSize="@dimen/text_size_caption" />
+
+                <TextView
+                    android:id="@+id/tvDetailCategory"
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:layout_marginBottom="@dimen/spacing_medium"
+                    android:textColor="@color/color_text_primary"
+                    android:textSize="@dimen/text_size_body"
+                    tools:text="Makan &amp; Minum" />
+
+                <!-- Tanggal -->
+                <TextView
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:text="@string/label_detail_date"
+                    android:textColor="@color/color_text_secondary"
+                    android:textSize="@dimen/text_size_caption" />
+
+                <TextView
+                    android:id="@+id/tvDetailDate"
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:layout_marginBottom="@dimen/spacing_medium"
+                    android:textColor="@color/color_text_primary"
+                    android:textSize="@dimen/text_size_body"
+                    tools:text="20 Oktober 2023" />
+
+                <!-- Status Lunas / Verifikasi -->
+                <TextView
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:text="@string/label_detail_settled"
+                    android:textColor="@color/color_text_secondary"
+                    android:textSize="@dimen/text_size_caption" />
+
+                <TextView
+                    android:id="@+id/tvDetailSettled"
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:layout_marginBottom="@dimen/spacing_medium"
+                    android:textColor="@color/color_text_primary"
+                    android:textSize="@dimen/text_size_body"
+                    tools:text="Lunas / Terverifikasi" />
+
+                <!-- Transaksi Rutin -->
+                <TextView
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:text="@string/label_detail_routine"
+                    android:textColor="@color/color_text_secondary"
+                    android:textSize="@dimen/text_size_caption" />
+
+                <TextView
+                    android:id="@+id/tvDetailRoutine"
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:textColor="@color/color_text_primary"
+                    android:textSize="@dimen/text_size_body"
+                    tools:text="Tidak (Sekali)" />
+
+            </LinearLayout>
+
+        </androidx.cardview.widget.CardView>
+
+        <!-- Tombol Bagikan Struk (Implicit Intent ACTION_SEND) -->
+        <Button
+            android:id="@+id/btnShareReceipt"
+            android:layout_width="match_parent"
+            android:layout_height="@dimen/button_height"
+            android:layout_marginBottom="@dimen/spacing_medium"
+            android:text="@string/button_share_receipt"
+            android:drawableStart="@drawable/ic_share"
+            android:textSize="@dimen/text_size_subhead"
+            android:textStyle="bold" />
+
+        <!-- Tombol Buka Edukasi Keuangan (Implicit Intent ACTION_VIEW) -->
+        <Button
+            android:id="@+id/btnFinancialEducation"
+            style="@style/Widget.Material3.Button.OutlinedButton"
+            android:layout_width="match_parent"
+            android:layout_height="@dimen/button_height"
+            android:layout_marginBottom="@dimen/spacing_xlarge"
+            android:text="@string/button_financial_education"
+            android:drawableStart="@drawable/ic_open_in_browser"
+            android:textSize="@dimen/text_size_subhead"
+            android:textStyle="bold" />
+
+        <!-- TextView Informasi Sumber dengan autoLink="web" -->
+        <TextView
+            android:id="@+id/tvFinancialSource"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:autoLink="web"
+            android:gravity="center"
+            android:linksClickable="true"
+            android:text="@string/financial_source_info"
+            android:textColor="@color/color_text_secondary"
+            android:textSize="@dimen/text_size_caption" />
+
+    </LinearLayout>
+
+</ScrollView>

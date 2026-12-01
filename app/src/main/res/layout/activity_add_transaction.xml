@@ -1,0 +1,174 @@
+<?xml version="1.0" encoding="utf-8"?>
+<ScrollView xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="@color/background_light"
+    android:fillViewport="true"
+    tools:context=".AddTransactionActivity">
+
+    <!-- Satu LinearLayout vertikal membungkus seluruh form input -->
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="vertical"
+        android:padding="@dimen/spacing_standard">
+
+        <!-- 1) EditText untuk Judul Transaksi (dengan fokus awal requestFocus()) -->
+        <com.google.android.material.textfield.TextInputLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginBottom="@dimen/spacing_medium"
+            style="@style/Widget.Material3.TextInputLayout.OutlinedBox">
+
+            <com.google.android.material.textfield.TextInputEditText
+                android:id="@+id/etTransactionTitle"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:hint="@string/label_transaction_title"
+                android:inputType="textCapSentences"
+                android:maxLines="1"
+                android:textColor="@color/color_text_primary"
+                android:textSize="@dimen/text_size_body">
+                <requestFocus />
+            </com.google.android.material.textfield.TextInputEditText>
+        </com.google.android.material.textfield.TextInputLayout>
+
+        <!-- EditText untuk Nominal (Rp) dengan inputType="number" -->
+        <com.google.android.material.textfield.TextInputLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginBottom="@dimen/spacing_medium"
+            style="@style/Widget.Material3.TextInputLayout.OutlinedBox">
+
+            <com.google.android.material.textfield.TextInputEditText
+                android:id="@+id/etTransactionAmount"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:hint="@string/label_transaction_amount"
+                android:inputType="number"
+                android:maxLines="1"
+                android:textColor="@color/color_text_primary"
+                android:textSize="@dimen/text_size_body" />
+        </com.google.android.material.textfield.TextInputLayout>
+
+        <!-- 2) RadioGroup dengan 2 RadioButton: Pemasukan dan Pengeluaran -->
+        <TextView
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginBottom="@dimen/spacing_tiny"
+            android:text="@string/label_transaction_type"
+            android:textColor="@color/color_text_primary"
+            android:textSize="@dimen/text_size_caption"
+            android:textStyle="bold" />
+
+        <RadioGroup
+            android:id="@+id/rgTransactionType"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginBottom="@dimen/spacing_medium"
+            android:orientation="horizontal">
+
+            <RadioButton
+                android:id="@+id/rbIncome"
+                android:layout_width="0dp"
+                android:layout_height="wrap_content"
+                android:layout_weight="1"
+                android:checked="true"
+                android:text="@string/radio_income"
+                android:textColor="@color/color_income"
+                android:textSize="@dimen/text_size_body" />
+
+            <RadioButton
+                android:id="@+id/rbExpense"
+                android:layout_width="0dp"
+                android:layout_height="wrap_content"
+                android:layout_weight="1"
+                android:text="@string/radio_expense"
+                android:textColor="@color/color_expense"
+                android:textSize="@dimen/text_size_body" />
+        </RadioGroup>
+
+        <!-- 3) Spinner untuk Kategori dengan Card/Outlined Container agar lebih rapi -->
+        <TextView
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginBottom="@dimen/spacing_tiny"
+            android:text="@string/label_category"
+            android:textColor="@color/color_text_primary"
+            android:textSize="@dimen/text_size_caption"
+            android:textStyle="bold" />
+
+        <androidx.cardview.widget.CardView
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginBottom="@dimen/spacing_medium"
+            app:cardCornerRadius="8dp"
+            app:cardElevation="1dp"
+            app:cardBackgroundColor="@color/white">
+
+            <Spinner
+                android:id="@+id/spinnerCategory"
+                android:layout_width="match_parent"
+                android:layout_height="@dimen/button_height"
+                android:paddingStart="@dimen/spacing_small"
+                android:paddingEnd="@dimen/spacing_small" />
+        </androidx.cardview.widget.CardView>
+
+        <!-- 6) Button Pilih Tanggal -->
+        <TextView
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginBottom="@dimen/spacing_tiny"
+            android:text="@string/label_date"
+            android:textColor="@color/color_text_primary"
+            android:textSize="@dimen/text_size_caption"
+            android:textStyle="bold" />
+
+        <Button
+            android:id="@+id/btnSelectDate"
+            style="@style/Widget.Material3.Button.OutlinedButton"
+            android:layout_width="match_parent"
+            android:layout_height="@dimen/button_height"
+            android:layout_marginBottom="@dimen/spacing_medium"
+            android:text="@string/button_select_date"
+            android:textColor="@color/color_text_primary"
+            android:drawableStart="@drawable/ic_calendar"
+            android:gravity="center" />
+
+        <!-- 4) CheckBox untuk status "Sudah Lunas / Terverifikasi" -->
+        <CheckBox
+            android:id="@+id/cbSettled"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginBottom="@dimen/spacing_medium"
+            android:checked="true"
+            android:text="@string/checkbox_settled"
+            android:textColor="@color/color_text_primary"
+            android:textSize="@dimen/text_size_body" />
+
+        <!-- 5) Switch untuk menandai "Transaksi Rutin" -->
+        <Switch
+            android:id="@+id/switchRoutine"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginBottom="@dimen/spacing_xlarge"
+            android:text="@string/switch_routine"
+            android:textColor="@color/color_text_primary"
+            android:textSize="@dimen/text_size_body"
+            tools:ignore="UseSwitchCompatOrMaterialXml" />
+
+        <!-- 7) Button Simpan -->
+        <Button
+            android:id="@+id/btnSave"
+            android:layout_width="match_parent"
+            android:layout_height="@dimen/button_height"
+            android:text="@string/button_save"
+            android:textColor="@color/white"
+            android:textSize="@dimen/text_size_subhead"
+            android:textStyle="bold" />
+
+    </LinearLayout>
+
+</ScrollView>
